@@ -1,0 +1,2313 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أخلاقيات الممارسة المهنية للخدمة الاجتماعية - د. طارق</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Amiri:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --gold: #C9A84C;
+            --gold-light: #E8C96A;
+            --gold-dark: #8B6914;
+            --navy: #0D1B2A;
+            --navy-mid: #1B2E42;
+            --navy-light: #243B55;
+            --cream: #F5F0E8;
+            --cream-dark: #EDE4D0;
+            --text-dark: #1a1a2e;
+            --text-mid: #2d3561;
+            --accent-green: #2E7D32;
+            --accent-teal: #00695C;
+            --accent-red: #B71C1C;
+            --accent-purple: #4A148C;
+            --shadow: 0 8px 32px rgba(13, 27, 42, 0.18);
+            --shadow-gold: 0 4px 20px rgba(201, 168, 76, 0.3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: var(--navy);
+            color: var(--cream);
+            min-height: 100vh;
+            direction: rtl;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 50%, var(--navy-light) 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 3px solid var(--gold);
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A84C' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.4;
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 30px 30px;
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .header-badge {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            padding: 5px 18px;
+            border-radius: 20px;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+        }
+
+        header h1 {
+            font-family: 'Amiri', serif;
+            font-size: clamp(24px, 4vw, 42px);
+            font-weight: 700;
+            color: var(--gold-light);
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: rgba(245, 240, 232, 0.7);
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        /* ===== NAV TABS ===== */
+        .nav-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            padding: 20px 30px;
+            background: rgba(0, 0, 0, 0.3);
+            border-top: 1px solid rgba(201, 168, 76, 0.2);
+        }
+
+        .nav-tab {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(201, 168, 76, 0.3);
+            color: var(--cream);
+            padding: 8px 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-family: 'Cairo', sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .nav-tab:hover,
+        .nav-tab.active {
+            background: var(--gold);
+            color: var(--navy);
+            border-color: var(--gold);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        .section {
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== SECTION TITLE ===== */
+        .section-title {
+            font-family: 'Amiri', serif;
+            font-size: 28px;
+            color: var(--gold-light);
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid rgba(201, 168, 76, 0.3);
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 2px;
+            background: var(--gold);
+        }
+
+        /* ===== MIND MAP ===== */
+        .mindmap-container {
+            background: var(--navy-mid);
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            overflow-x: auto;
+        }
+
+        .mindmap-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--gold);
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .mindmap-center {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .mm-root {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 900;
+            font-size: 15px;
+            text-align: center;
+            box-shadow: var(--shadow-gold);
+        }
+
+        .mm-branches {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            width: 100%;
+        }
+
+        .mm-branch {
+            flex: 1;
+            min-width: 160px;
+            max-width: 220px;
+            background: var(--navy-light);
+            border: 2px solid;
+            border-radius: 12px;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .mm-branch.green {
+            border-color: #4CAF50;
+        }
+
+        .mm-branch.teal {
+            border-color: #26A69A;
+        }
+
+        .mm-branch.orange {
+            border-color: #FF7043;
+        }
+
+        .mm-branch.purple {
+            border-color: #AB47BC;
+        }
+
+        .mm-branch.blue {
+            border-color: #42A5F5;
+        }
+
+        .mm-branch.pink {
+            border-color: #EC407A;
+        }
+
+        .mm-branch.yellow {
+            border-color: #FFA726;
+        }
+
+        .mm-branch.cyan {
+            border-color: #26C6DA;
+        }
+
+        .mm-branch-title {
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .mm-branch.green .mm-branch-title {
+            color: #4CAF50;
+        }
+
+        .mm-branch.teal .mm-branch-title {
+            color: #26A69A;
+        }
+
+        .mm-branch.orange .mm-branch-title {
+            color: #FF7043;
+        }
+
+        .mm-branch.purple .mm-branch-title {
+            color: #AB47BC;
+        }
+
+        .mm-branch.blue .mm-branch-title {
+            color: #42A5F5;
+        }
+
+        .mm-branch.pink .mm-branch-title {
+            color: #EC407A;
+        }
+
+        .mm-branch.yellow .mm-branch-title {
+            color: #FFA726;
+        }
+
+        .mm-branch.cyan .mm-branch-title {
+            color: #26C6DA;
+        }
+
+        .mm-leaf {
+            font-size: 11px;
+            color: rgba(245, 240, 232, 0.75);
+            line-height: 1.8;
+        }
+
+        /* ===== CONTENT CARDS ===== */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: var(--navy-mid);
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            border-radius: 14px;
+            padding: 22px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-gold);
+            border-color: rgba(201, 168, 76, 0.5);
+        }
+
+        .card-icon {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .card h3 {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--gold-light);
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(201, 168, 76, 0.2);
+        }
+
+        .card p,
+        .card li {
+            font-size: 13px;
+            color: rgba(245, 240, 232, 0.82);
+            line-height: 1.8;
+        }
+
+        .card ul {
+            padding-right: 16px;
+        }
+
+        .card li {
+            margin-bottom: 4px;
+        }
+
+        /* ===== DEFINITION BOX ===== */
+        .def-box {
+            background: linear-gradient(135deg, rgba(201, 168, 76, 0.12), rgba(201, 168, 76, 0.04));
+            border: 1px solid rgba(201, 168, 76, 0.35);
+            border-right: 4px solid var(--gold);
+            border-radius: 10px;
+            padding: 18px 22px;
+            margin: 15px 0;
+        }
+
+        .def-box .def-term {
+            font-weight: 700;
+            color: var(--gold-light);
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+
+        .def-box p {
+            font-size: 13px;
+            color: rgba(245, 240, 232, 0.85);
+            line-height: 1.9;
+        }
+
+        /* ===== INFO BOX ===== */
+        .info-box {
+            background: rgba(30, 80, 120, 0.3);
+            border: 1px solid rgba(66, 165, 245, 0.3);
+            border-right: 4px solid #42A5F5;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin: 12px 0;
+            font-size: 13px;
+            color: rgba(245, 240, 232, 0.85);
+            line-height: 1.9;
+        }
+
+        .info-box strong {
+            color: #42A5F5;
+        }
+
+        /* ===== HIGHLIGHT BOX ===== */
+        .highlight-box {
+            background: rgba(76, 175, 80, 0.12);
+            border: 1px solid rgba(76, 175, 80, 0.3);
+            border-right: 4px solid #4CAF50;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin: 12px 0;
+            font-size: 13px;
+            color: rgba(245, 240, 232, 0.85);
+            line-height: 1.9;
+        }
+
+        .highlight-box strong {
+            color: #81C784;
+        }
+
+        /* ===== NUMBERED LIST ===== */
+        .num-list {
+            counter-reset: item;
+            padding: 0;
+        }
+
+        .num-list li {
+            counter-increment: item;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 13px;
+            color: rgba(245, 240, 232, 0.85);
+            line-height: 1.7;
+            list-style: none;
+        }
+
+        .num-list li::before {
+            content: counter(item);
+            background: var(--gold);
+            color: var(--navy);
+            min-width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 12px;
+            flex-shrink: 0;
+        }
+
+        /* ===== QUIZ ===== */
+        .quiz-container {
+            margin-top: 20px;
+        }
+
+        .quiz-question {
+            background: var(--navy-mid);
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            transition: border-color 0.3s;
+        }
+
+        .quiz-question:hover {
+            border-color: rgba(201, 168, 76, 0.4);
+        }
+
+        .q-text {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--cream);
+            margin-bottom: 14px;
+            line-height: 1.7;
+        }
+
+        .q-num {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-left: 8px;
+        }
+
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .option {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 10px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background: rgba(255, 255, 255, 0.03);
+            transition: all 0.2s;
+            font-size: 13px;
+            color: rgba(245, 240, 232, 0.85);
+            line-height: 1.5;
+        }
+
+        .option:hover {
+            background: rgba(201, 168, 76, 0.1);
+            border-color: rgba(201, 168, 76, 0.3);
+        }
+
+        .option.correct {
+            background: rgba(76, 175, 80, 0.18);
+            border-color: #4CAF50;
+            color: #A5D6A7;
+        }
+
+        .option.wrong {
+            background: rgba(183, 28, 28, 0.15);
+            border-color: #EF5350;
+            color: #EF9A9A;
+        }
+
+        .option-letter {
+            min-width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .option.correct .option-letter {
+            background: #4CAF50;
+            color: white;
+        }
+
+        .option.wrong .option-letter {
+            background: #EF5350;
+            color: white;
+        }
+
+        .explanation {
+            margin-top: 10px;
+            padding: 10px 14px;
+            background: rgba(255, 235, 59, 0.08);
+            border: 1px solid rgba(255, 235, 59, 0.2);
+            border-radius: 8px;
+            font-size: 12px;
+            color: #FFF176;
+            display: none;
+            line-height: 1.7;
+        }
+
+        .explanation.show {
+            display: block;
+        }
+
+        .quiz-score {
+            background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+            color: var(--navy);
+            padding: 16px 24px;
+            border-radius: 12px;
+            text-align: center;
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        .quiz-score.show {
+            display: block;
+        }
+
+        .btn-check {
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: block;
+            margin: 20px auto;
+        }
+
+        .btn-check:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .tf-options {
+            display: flex;
+            gap: 10px;
+            margin-top: 8px;
+        }
+
+        .tf-btn {
+            flex: 1;
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--cream);
+            cursor: pointer;
+            font-family: 'Cairo', sans-serif;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+
+        .tf-btn:hover {
+            background: rgba(201, 168, 76, 0.1);
+            border-color: var(--gold);
+        }
+
+        .tf-btn.selected {
+            border-color: var(--gold);
+            background: rgba(201, 168, 76, 0.15);
+            color: var(--gold-light);
+        }
+
+        .tf-btn.correct {
+            background: rgba(76, 175, 80, 0.2);
+            border-color: #4CAF50;
+            color: #A5D6A7;
+        }
+
+        .tf-btn.wrong {
+            background: rgba(183, 28, 28, 0.15);
+            border-color: #EF5350;
+            color: #EF9A9A;
+        }
+
+        /* ===== TABLE ===== */
+        .styled-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 13px;
+        }
+
+        .styled-table th {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 10px 14px;
+            text-align: right;
+            font-weight: 700;
+        }
+
+        .styled-table td {
+            padding: 10px 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            color: rgba(245, 240, 232, 0.85);
+            background: rgba(255, 255, 255, 0.02);
+            vertical-align: top;
+            line-height: 1.7;
+        }
+
+        .styled-table tr:hover td {
+            background: rgba(201, 168, 76, 0.05);
+        }
+
+        /* ===== ACCORDION ===== */
+        .accordion {
+            margin: 15px 0;
+        }
+
+        .acc-item {
+            background: var(--navy-mid);
+            border: 1px solid rgba(201, 168, 76, 0.15);
+            border-radius: 10px;
+            margin-bottom: 8px;
+            overflow: hidden;
+        }
+
+        .acc-header {
+            padding: 14px 18px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--gold-light);
+            transition: background 0.2s;
+        }
+
+        .acc-header:hover {
+            background: rgba(201, 168, 76, 0.08);
+        }
+
+        .acc-arrow {
+            transition: transform 0.3s;
+            font-size: 12px;
+        }
+
+        .acc-item.open .acc-arrow {
+            transform: rotate(180deg);
+        }
+
+        .acc-body {
+            padding: 0 18px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.3s;
+            font-size: 13px;
+            color: rgba(245, 240, 232, 0.82);
+            line-height: 1.9;
+        }
+
+        .acc-item.open .acc-body {
+            max-height: 800px;
+            padding: 0 18px 16px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: rgba(245, 240, 232, 0.4);
+            font-size: 12px;
+            border-top: 1px solid rgba(201, 168, 76, 0.15);
+            margin-top: 40px;
+        }
+
+        /* ===== PROGRESS BAR ===== */
+        .progress-wrap {
+            margin: 6px 0 2px;
+        }
+
+        .progress-bar {
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 3px;
+            background: var(--gold);
+            transition: width 0.8s ease;
+        }
+
+        /* ===== TAGS ===== */
+        .tag {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 600;
+            margin: 2px;
+        }
+
+        .tag-gold {
+            background: rgba(201, 168, 76, 0.18);
+            color: var(--gold-light);
+            border: 1px solid rgba(201, 168, 76, 0.3);
+        }
+
+        .tag-green {
+            background: rgba(76, 175, 80, 0.15);
+            color: #A5D6A7;
+            border: 1px solid rgba(76, 175, 80, 0.3);
+        }
+
+        .tag-blue {
+            background: rgba(66, 165, 245, 0.15);
+            color: #90CAF9;
+            border: 1px solid rgba(66, 165, 245, 0.3);
+        }
+
+        @media(max-width:600px) {
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .mm-branch {
+                min-width: 130px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="header-badge">مادة الدراسة</div>
+            <h1>أخلاقيات الممارسة المهنية للخدمة الاجتماعية (٤)</h1>
+            <p>الدكتور / طارق &nbsp;•&nbsp; محاضرة ليلة الامتحان &nbsp;•&nbsp; س، ج شامل</p>
+        </div>
+        <nav class="nav-tabs active">
+            <button class="nav-tab active" onclick="showSection('home')">🏠 الرئيسية</button>
+            <button class="nav-tab active" onclick="showSection('ch1')">📗 الفصل الأول</button>
+            <button class="nav-tab active" onclick="showSection('ch2')">📘 الفصل الثاني</button>
+            <button class="nav-tab active" onclick="showSection('ch3')">📙 الفصل الثالث</button>
+            <button class="nav-tab active" onclick="showSection('ch4')">📕 الفصل الرابع</button>
+            <button class="nav-tab active" onclick="showSection('ch5')">📓 الفصل الخامس</button>
+            <button class="nav-tab active" onclick="showSection('q1')">✏️ أسئلة الفصل الأول</button>
+            <button class="nav-tab active" onclick="showSection('q2')">✏️ أسئلة الفصل الثاني</button>
+            <button class="nav-tab active" onclick="showSection('q3')">✏️ أسئلة الفصل الثالث</button>
+            <button class="nav-tab active" onclick="showSection('q4')">✏️ أسئلة الفصل الرابع</button>
+            <button class="nav-tab active" onclick="showSection('comprehensive')">🎯 أسئلة شاملة</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ======= HOME ======= -->
+        <div id="home" class="section active">
+            <h2 class="section-title">نظرة عامة على المادة</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">📗</div>
+                    <h3>الفصل الأول — المفاهيم القيمية</h3>
+                    <p>المفاهيم المرتبطة بالإطار القيمي لممارسة الخدمة الاجتماعية والمفاهيم المرتبطة بالممارسة العامة.
+                    </p>
+                    <br>
+                    <div class="progress-wrap">
+                        <div style="font-size:11px;color:var(--gold);margin-bottom:4px;">أهمية الفصل</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📘</div>
+                    <h3>الفصل الثاني — الخلفية التاريخية</h3>
+                    <p>الخلفية التاريخية لتحديد قيم وأخلاقيات الخدمة الاجتماعية في المجتمع الأمريكي والمصري.</p>
+                    <br>
+                    <div class="progress-wrap">
+                        <div style="font-size:11px;color:var(--gold);margin-bottom:4px;">أهمية الفصل</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:80%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📙</div>
+                    <h3>الفصل الثالث — المعايير الدولية</h3>
+                    <p>المعايير الدولية لقيم وأخلاقيات مهنة الخدمة الاجتماعية وضمانات حماية حقوق الإنسان.</p>
+                    <br>
+                    <div class="progress-wrap">
+                        <div style="font-size:11px;color:var(--gold);margin-bottom:4px;">أهمية الفصل</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:85%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📕</div>
+                    <h3>الفصل الرابع — القيم والأخلاقيات</h3>
+                    <p>ما هي القيم والأخلاقيات للخدمة الاجتماعية، أهميتها، الميثاق الأخلاقي، وميثاق أخلاقيات التعليم.
+                    </p>
+                    <br>
+                    <div class="progress-wrap">
+                        <div style="font-size:11px;color:var(--gold);margin-bottom:4px;">أهمية الفصل</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:95%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📓</div>
+                    <h3>الفصل الخامس — الخدمة الإلكترونية</h3>
+                    <p>أخلاقيات ممارسة الخدمة الاجتماعية الإلكترونية وأخلاقيات ممارسة مهنة الخدمة الاجتماعية في مجال
+                        المسنين.</p>
+                    <br>
+                    <div class="progress-wrap">
+                        <div style="font-size:11px;color:var(--gold);margin-bottom:4px;">أهمية الفصل</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="def-box">
+                <div class="def-term">💡 نصيحة للمذاكرة</div>
+                <p>ركز على التعريفات والفرق بين المصطلحات المتشابهة مثل (القيم — الأخلاق — الأخلاقيات — الميثاق
+                    الأخلاقي). كذلك راجع أجزاء الميثاق الأخلاقي للأخصائيين الاجتماعيين الستة والمعايير الدولية. أسئلة
+                    الصح والغلط والاختيار من متعدد هي الأكثر تكراراً في الامتحانات.</p>
+            </div>
+        </div>
+
+        <!-- ======= CHAPTER 1 ======= -->
+        <div id="ch1" class="section active">
+            <h2 class="section-title">الفصل الأول — المفاهيم المرتبطة بالإطار القيمي والممارسة</h2>
+
+            <!-- Mind Map -->
+            <div class="mindmap-container">
+                <div class="mindmap-title">🧠 الخريطة الذهنية — الفصل الأول</div>
+                <div class="mindmap-center">
+                    <div class="mm-root">الفصل الأول: المفاهيم القيمية</div>
+                    <div class="mm-branches">
+                        <div class="mm-branch green">
+                            <div class="mm-branch-title">📌 القيمة Value</div>
+                            <div class="mm-leaf">الصفات الأخلاقية الفاصلة<br>تعتمد على التعاليم الدينية<br>توجّه السلوك
+                                البشري</div>
+                        </div>
+                        <div class="mm-branch teal">
+                            <div class="mm-branch-title">📌 تصنيفات القيم</div>
+                            <div class="mm-leaf">نظرية — دينية<br>اقتصادية — سياسية<br>اجتماعية</div>
+                        </div>
+                        <div class="mm-branch orange">
+                            <div class="mm-branch-title">📌 القيمة والحاجة</div>
+                            <div class="mm-leaf">الحاجة: إحساس الكائن بافتقاد شيء<br>الحافز يوجّه نحو الهدف<br>ارتباطها
+                                بالوعي المهني</div>
+                        </div>
+                        <div class="mm-branch purple">
+                            <div class="mm-branch-title">📌 القيمة والدوافع</div>
+                            <div class="mm-leaf">الدافع: حالة شعورية<br>الفرق: القيمة بالوجوبية<br>الهدف يختلف بينهما
+                            </div>
+                        </div>
+                        <div class="mm-branch blue">
+                            <div class="mm-branch-title">📌 المعتقدات</div>
+                            <div class="mm-leaf">وصفية — تقييمية<br>أمرة وناهية<br>ثابتة نسبياً</div>
+                        </div>
+                        <div class="mm-branch pink">
+                            <div class="mm-branch-title">📌 نسق القيم</div>
+                            <div class="mm-leaf">مجموعة مرتبة حسب الأهمية<br>محددات: بيئية، سيكولوجية، بيولوجية<br>تنظم
+                                سلوك الفرد</div>
+                        </div>
+                        <div class="mm-branch yellow">
+                            <div class="mm-branch-title">📌 الأساس القيمي</div>
+                            <div class="mm-leaf">مجموعة معايير مركبة<br>موجه للأدوار الاجتماعية<br>6 قيم أساسية للمهنة
+                            </div>
+                        </div>
+                        <div class="mm-branch cyan">
+                            <div class="mm-branch-title">📌 القيم المهنية</div>
+                            <div class="mm-leaf">احترام كرامة الإنسان<br>حرية الاختيار والتوجيه<br>الميثاق الأخلاقي
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content -->
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">🔑</div>
+                    <h3>تعريف القيمة (Value)</h3>
+                    <p>هي مجموعة الصفات الأخلاقية الفاصلة والتي تعتمد على التعاليم الدينية في توجيه السلوك البشري والتي
+                        تقوم عليها الحياة الاجتماعية ويتم التعبير عنها باستخدام الأقوال والأفعال الدالة على الخير.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📊</div>
+                    <h3>تصنيفات القيم الخمسة</h3>
+                    <ul>
+                        <li><strong>النظرية:</strong> رغبة الفرد بالتعلم واكتشاف المعلومات</li>
+                        <li><strong>الدينية:</strong> الالتزام بتعاليم الدين وحب الخير</li>
+                        <li><strong>الاقتصادية:</strong> البحث الدائم عن الربح والثروات</li>
+                        <li><strong>السياسية:</strong> البحث عن القوة والسلطة</li>
+                        <li><strong>الاجتماعية:</strong> معايير ومبادئ تضبط السلوك</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚙️</div>
+                    <h3>أساليب تكوين القيم</h3>
+                    <ol class="num-list">
+                        <li>الإشباع</li>
+                        <li>القوانين</li>
+                        <li>الإعلام</li>
+                        <li>الدين</li>
+                        <li>القدوة الصالحة</li>
+                    </ol>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🏛️</div>
+                    <h3>القيم الاجتماعية</h3>
+                    <p>ركيزة أساسية في المجتمعات، تقام عليها الأمم وتتعلق بالأخلاق والمبادئ. تشمل:</p>
+                    <ul>
+                        <li>التسامح — الصدق — الحياء</li>
+                        <li>الإيثار — الكرم — التعاون</li>
+                        <li>التعاضد</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>الفرق بين القيمة والدافع</h3>
+                    <p>الدافع: حالة شعورية تدفع الكائن نحو هدف معين.<br><br>
+                        القيمة: أحد المحددات الأساسية للسلوك.<br><br>
+                        الفرق: القيمة تتسم بالوجوبية (يجب)، بينما الدافع وصفي. الهدف يختلف في كل منهما.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🧩</div>
+                    <h3>الفرق بين القيمة والسمة</h3>
+                    <p>السمة: من المفاهيم الأساسية في بناء الشخصية — خاصية للسلوك تتسف بالاستمرار.<br><br>
+                        القيم: أكثر تحديداً ونوعية، ليست سمات ولكن يمكن تغييرها.<br><br>
+                        قياساً: العدوانية سمة، الشجاعة سمة.</p>
+                </div>
+            </div>
+
+            <div class="def-box">
+                <div class="def-term">نسق القيم — مفهوم مهم للامتحان</div>
+                <p>فكرة نسق القيم تقوم على تصور مؤداه أنه لا يمكن دراسة قيمة معينة أو فهمها بمعزل عن القيم الأخرى، فهناك
+                    نسق أو هرمي منظم به مجموعة من القيم مرتبة حسب أهميتها. ويقصد بنسق القيم "مجموعة القيم المترابطة التي
+                    تنظم سلوك الفرد وتصرفاته وتتم غالباً دون وعي الفرد".</p>
+            </div>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">الأساس القيمي للخدمة الاجتماعية</h3>
+            <div class="info-box">
+                <strong>التعريف:</strong> هو مجموعة مركبة من المعايير وتستخدم كمستوى للسلوك يستهدف الأدوار الاجتماعية
+                وتحدد متطلبات كل دور وواجباتها بما يسهم في اتساق وتكامل هذه الأدوار.
+            </div>
+
+            <div class="accordion">
+                <div class="acc-item">
+                    <div class="acc-header" onclick="toggleAcc(this)">
+                        <span>أهم قيم الخدمة الاجتماعية لتحقيق السياسة الاجتماعية (6 قيم)</span>
+                        <span class="acc-arrow">▼</span>
+                    </div>
+                    <div class="acc-body">
+                        <ol class="num-list">
+                            <li>التأكيد على التزام المجتمع الاجتماعية لتوفير فرص متكافئة لنمو وتطور المجتمع</li>
+                            <li>الالتزام بأن جميع أفراد المجتمع لهم الحق في أن يقرروا ما يريدونه (حق تقرير المصير)</li>
+                            <li>تنمية التعاون بين المواطنين وتوفير فرص العدالة الاجتماعية</li>
+                            <li>الإيمان بحق كل الناس في الرعاية الصحية والغذاء والمسكن الاجتماعي</li>
+                            <li>مراعاة الظروف الاقتصادية والسكانية والتغيرات التقنية التي يمر بها المجتمع</li>
+                            <li>الاهتمام بالفقراء والمضطهدين والذين يعانون مشكلات اجتماعية</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="acc-item">
+                    <div class="acc-header" onclick="toggleAcc(this)">
+                        <span>القيم المهنية للخدمة الاجتماعية لتوجيه السلوك المهني للأخصائي</span>
+                        <span class="acc-arrow">▼</span>
+                    </div>
+                    <div class="acc-body">
+                        <div class="def-box">
+                            <div class="def-term">احترام كرامة الإنسان</div>
+                            <p>قضية إنسانية حقيقية قرآنية تؤكد أن الإنسان خُلق مكرم من خالقه جل وعلا، وهذا ما ينبغي أن
+                                تؤمن به الخدمة الاجتماعية وتتأسس على ممارستها المهنية في شتى مجالاتها.</p>
+                        </div>
+                        <div class="def-box">
+                            <div class="def-term">حرية الاختيار والتوجيه الذاتي</div>
+                            <p>قدرة الإنسان الأساسية وهي ترتبط ارتباطاً وثيقاً بقيمة كرامة الإنسان، وتتمثل حرية الاختيار
+                                في من الإكراه والإجبار، وتبعاً لذلك فالخدمة الاجتماعية ينبغي أن تسعى إلى مساعدة الإنسان
+                                على تحمل مسئوليته إزاء نفسه وأسرته ومجتمعه.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="acc-item">
+                    <div class="acc-header" onclick="toggleAcc(this)">
+                        <span>المفاهيم المرتبطة بالإطار الأخلاقي (الأخلاق — الأخلاقيات — الميثاق)</span>
+                        <span class="acc-arrow">▼</span>
+                    </div>
+                    <div class="acc-body">
+                        <table class="styled-table">
+                            <tr>
+                                <th>المفهوم</th>
+                                <th>التعريف</th>
+                            </tr>
+                            <tr>
+                                <td><strong>الأخلاق</strong></td>
+                                <td>مجموعة القيم والمبادئ التي تحرك الشعوب مثل العدل والمساواة والحرية، تصبح قانوناً
+                                    ثقافياً ووسنداً قانونياً</td>
+                            </tr>
+                            <tr>
+                                <td><strong>الأخلاقيات</strong></td>
+                                <td>مجموعة القيم والآداب المتعارف عليها شفاهة أو كتابة بين أصحاب مهنة معينة</td>
+                            </tr>
+                            <tr>
+                                <td><strong>أخلاقيات العمل</strong></td>
+                                <td>عبارة عن قيمة تعتمد على العمل الجاد والاجتهاد بالاعتقاد بأن العمل أخلاقي كبير وهو
+                                    صقل الشخصية</td>
+                            </tr>
+                            <tr>
+                                <td><strong>الالتزام الأخلاقي</strong></td>
+                                <td>الالتزام بالسلوك الأخلاقي أي القدرة على الاتساق الأخلاقي والتوازن بين السلوك الفعلي
+                                    وما يعلنه من مبادئ</td>
+                            </tr>
+                            <tr>
+                                <td><strong>الميثاق الأخلاقي</strong></td>
+                                <td>بيان للمبادئ الأخلاقية والقيم والسلوكيات المتوقعة من أعضاء أو أفراد مهنة واحدة —
+                                    أساسه: العدالة والمساواة والولاء والأمانة والمسئولية والسرية</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Responsibility Section -->
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">المفاهيم المرتبطة بالممارسة العامة
+            </h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">🌍</div>
+                    <h3>المسئولية الاجتماعية</h3>
+                    <p>إقرار الفرد بما يصدر عنه من أفعال واستعداده لتحمل نتائج الأفعال. تتحدد أبعادها الأخلاقية في:
+                        التنشئة الاجتماعية السليمة، الإحساس والتعاون، الالتزام بالضبط الاجتماعي.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📐</div>
+                    <h3>المعيار الاجتماعي</h3>
+                    <p>مقياس أو قاعدة أو إطار مرجعي للخبرة والإدراك والاتجاهات الاجتماعية والسلوك الاجتماعي. يقيس السلوك
+                        الاجتماعي النموذجي الذي يتكرر بقبول اجتماعي دون رفض أو اعتراض.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎭</div>
+                    <h3>الامتثال الاجتماعي</h3>
+                    <p>يبني توجهات واعتقادات وسلوكيات متشابهة لنفس المجموعة الاجتماعية. عواملها: الإجماع، التناسك، حالة
+                        الجماعة، الالتزام بالمتابعة، الرأي السابق.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔄</div>
+                    <h3>التغيير الاجتماعي</h3>
+                    <p>نظام أو نسق يعمل على التنبؤ بالتغيير الذي يمكن أن يحدث داخل المجتمع وكيفية ضبطه. يستدعي التدخل
+                        أحياناً لمصالح المجتمع أو عملاً على ضعف التوتر.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= CHAPTER 2 ======= -->
+        <div id="ch2" class="section">
+            <h2 class="section-title">الفصل الثاني — الخلفية التاريخية لتحديد القيم والأخلاقيات</h2>
+
+            <!-- Mind Map -->
+            <div class="mindmap-container">
+                <div class="mindmap-title">🧠 الخريطة الذهنية — الفصل الثاني</div>
+                <div class="mindmap-center">
+                    <div class="mm-root">الخلفية التاريخية للقيم والأخلاقيات</div>
+                    <div class="mm-branches">
+                        <div class="mm-branch green">
+                            <div class="mm-branch-title">🌎 المجتمع الأمريكي</div>
+                            <div class="mm-leaf">التصنيع والتحضر السريع<br>حركة محلات الإصلاح<br>تدريس الخدمة بالجامعات
+                            </div>
+                        </div>
+                        <div class="mm-branch teal">
+                            <div class="mm-branch-title">🇪🇬 المجتمع المصري</div>
+                            <div class="mm-leaf">نظام الإحسان التقليدي<br>ثورة ١٩٥٢<br>نشوء نظام حديث</div>
+                        </div>
+                        <div class="mm-branch orange">
+                            <div class="mm-branch-title">🏛️ اللمسات الخاصة</div>
+                            <div class="mm-leaf">مساعدة الناس لأنفسهم<br>تنمية قدرات الأفراد<br>إحداث التغيير</div>
+                        </div>
+                        <div class="mm-branch purple">
+                            <div class="mm-branch-title">📚 القيم المهنية في الإطار</div>
+                            <div class="mm-leaf">الأخصائي الاجتماعي<br>الشخصية المهنية — الجمعية<br>أهمية القيم
+                                والأخلاقيات</div>
+                        </div>
+                        <div class="mm-branch blue">
+                            <div class="mm-branch-title">🔧 مقومات المهنة</div>
+                            <div class="mm-leaf">قوة العميل<br>حق تقرير المصير<br>العدالة — الكرامة الإنسانية</div>
+                        </div>
+                        <div class="mm-branch pink">
+                            <div class="mm-branch-title">🎯 أهداف الممارسة</div>
+                            <div class="mm-leaf">إعادة بناء القيم<br>إتاحة فرص التدريب<br>تحسين نوعية الحياة</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">🌎</div>
+                    <h3>ظهور الخدمة في الخارج (أمريكا)</h3>
+                    <ul>
+                        <li>التصنيع والتحضر السريع والهجرة أدت لتدهور أحياء مزدحمة</li>
+                        <li>حركة محلات الإصلاح الاجتماعي دفعت تطور المهنة</li>
+                        <li>تدريس الخدمة بالجامعات من القرن التاسع عشر</li>
+                        <li>بعد الحرب العالمية الثانية: الكساد أظهر الحاجة للأخصائيين</li>
+                        <li>تأسيس الخدمة كمهنة بأسس معرفية وقيمية وأخلاقية</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🇪🇬</div>
+                    <h3>ظهور الخدمة في الداخل (مصر)</h3>
+                    <ul>
+                        <li>صورة المجتمع قبل ٢٢ يوليو ١٩٥٢: عجز النظر السياسي، تدهور المعيشة</li>
+                        <li>من القرن العشرين وقبل الخمسينيات: نظام الإحسان التقليدي</li>
+                        <li>نشوء نظام حديث تطور تدريجياً حفزاً للأخصائيين</li>
+                        <li>ثورة ١٩٥٢ عملت على إلغاء فكرة الطبقية والاتجاه نحو التكافل</li>
+                        <li>رعاية اليتامى والمشردين من خلال فكرة الإحسان والشفقة</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">اللمسات الخاصة بالخدمة الاجتماعية
+            </h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">1️⃣</div>
+                    <h3>مساعدة الناس لينموا في اتجاهات معينة</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon">2️⃣</div>
+                    <h3>تنمية قدرات أفراد المجتمع كي يستطيعوا حل مشكلاتهم بأنفسهم</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon">3️⃣</div>
+                    <h3>المساهمة في إحداث التغيير في المجتمع وفي توزيع القوة وصنع القرار</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon">4️⃣</div>
+                    <h3>إنشاء برامج وخدمات جديدة أو تعديل البرامج والخدمات الموجودة</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon">5️⃣</div>
+                    <h3>تنمية الوعي الاجتماعي وتنمية الولاء نحو المجتمع</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon">6️⃣</div>
+                    <h3>العمل على مواجهة المشكلات وإيجاد حلول لها</h3>
+                </div>
+            </div>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">مقومات مهنة الخدمة الاجتماعية</h3>
+            <div class="info-box">
+                <strong>لماذا الخدمة الاجتماعية مهنة إنسانية؟</strong> لأنها فهي قيم إنسانية إنسانية أكدتها الأديان
+                وأفرتها الإنسانية، ومن أهم مقوماتها:
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">💪</div>
+                    <h3>قوة العميل</h3>
+                    <p>الأفراد يختلفون عن بعضهم كما كما يختلفون في مدى قوتهم وضعفهم. فالمساعدة الاجتماعية تقوم على حقيقة
+                        مساعدة هؤلاء الأفراد حينما تعجز قوته عن تحقيق التكيف السوي في حياته.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🗳️</div>
+                    <h3>حق تقرير المصير</h3>
+                    <p>من الحقوق الأساسية التي تؤمن بها الخدمة الاجتماعية في ممارستها مع العملاء أفراداً أو جماعات أو
+                        مجتمعات. وهو مصطلح يشير إلى الاعتراف بحق الإنسان في أن يحيا الحياة التي يختارها لنفسه وفق قيمه
+                        ومعتقداته.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚖️</div>
+                    <h3>العدالة</h3>
+                    <p>التسليم بقيمة كل كائن بشري، بغض النظر عن أي صفة خاصة كالجنس أو الوضع الاجتماعي أو الوضع الاقتصادي
+                        أو القوة وتعني الاختلافات بين الآخرين.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🌟</div>
+                    <h3>الكرامة الإنسانية</h3>
+                    <p>مقوّم أساسي من المقومات القيمية للخدمة الاجتماعية وتمثل ميزاراً أخلاقياً يلتزم به الممارس المهني.
+                        جزء من ايديولوجية المجتمع مستمدة من اعتقاد ما تقصده منه.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🤝</div>
+                    <h3>المسئولية الاجتماعية</h3>
+                    <p>إدراك الاعتماد المتبادل بين الكائنات البشرية والتسليم بحقوقه كحقوقه تماماً، وبفكرة الأخوة جميعاً
+                        بمعنى أن كل شخص مسئول لأخيه الإنسان.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= CHAPTER 3 ======= -->
+        <div id="ch3" class="section active">
+            <h2 class="section-title">الفصل الثالث — المعايير الدولية وضمانات حماية حقوق الإنسان</h2>
+
+            <div class="mindmap-container">
+                <div class="mindmap-title">🧠 الخريطة الذهنية — الفصل الثالث</div>
+                <div class="mindmap-center">
+                    <div class="mm-root">المعايير الدولية للخدمة الاجتماعية</div>
+                    <div class="mm-branches">
+                        <div class="mm-branch green">
+                            <div class="mm-branch-title">📜 ميثاق الأخصائيين الأمريكيين</div>
+                            <div class="mm-leaf">صادر من الجمعية الوطنية<br>6 أجزاء أساسية<br>6 مستويات أخلاقية</div>
+                        </div>
+                        <div class="mm-branch teal">
+                            <div class="mm-branch-title">🌍 الميثاق الدولي</div>
+                            <div class="mm-leaf">الاتحاد الدولي للأخصائيين<br>وضع الاتحاد الدولي<br>مبادئ أساسية 6</div>
+                        </div>
+                        <div class="mm-branch orange">
+                            <div class="mm-branch-title">🇬🇧 الميثاق البريطاني</div>
+                            <div class="mm-leaf">المجلس المركزي<br>5 قيم جوهرية<br>تحديد قيم المهنة</div>
+                        </div>
+                        <div class="mm-branch purple">
+                            <div class="mm-branch-title">🇨🇦 الميثاق الكندي</div>
+                            <div class="mm-leaf">الجمعية الكندية ١٩٩٤<br>مصلحة الأفضل للعميل<br>قواعد السلوك</div>
+                        </div>
+                        <div class="mm-branch blue">
+                            <div class="mm-branch-title">🏛️ اتفاقية حقوق الإنسان</div>
+                            <div class="mm-leaf">الاتفاقية الأمريكية<br>الميثاق الإفريقي<br>حماية الحقوق الأساسية</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">مبادئ الميثاق الأخلاقي للأخصائيين
+                الاجتماعيين (أمريكا)</h3>
+            <div class="info-box">
+                <strong>صادر من:</strong> الجمعية القومية للأخصائيين الاجتماعيين بالولايات المتحدة الأمريكية، وهي مبادئ
+                ينبغي أن يسترشد بها الأخصائيون الاجتماعيون أثناء ممارستهم لمهنتهم.
+            </div>
+
+            <h3 style="color:var(--gold-light);margin:20px 0 12px;font-size:16px;">أجزاء الميثاق الأخلاقي الستة</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>الجزء الأول — سلوك وتصرف الأخصائي الاجتماعي</h3>
+                    <p>اللوازم: الكفاءة — الخدمة — الأمانة — الدراسة والبحث</p>
+                </div>
+                <div class="card">
+                    <h3>الجزء الثاني — المسئولية الأخلاقية تجاه العملاء</h3>
+                    <ul>
+                        <li>الأولوية في اهتمامات العملاء</li>
+                        <li>حقوق وامتيازات العملاء</li>
+                        <li>الخصوصية والسرية</li>
+                        <li>الأجور العادلة من المؤسسة</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>الجزء الثالث — المسئولية تجاه الزملاء</h3>
+                    <ul>
+                        <li>الاحترام والكياسة والمعاملة</li>
+                        <li>التعامل مع عملاء الزملاء</li>
+                        <li>التضامن بين المهن المتداخلة</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>الجزء الرابع — المسئولية تجاه أصحاب العمل والمنظمة</h3>
+                    <p>التعهدات للمنظمة أو المؤسسة التي يعمل بها الأخصائي.</p>
+                </div>
+                <div class="card">
+                    <h3>الجزء الخامس — المسئولية تجاه مهنة الخدمة الاجتماعية</h3>
+                    <ul>
+                        <li>الحفاظ على تطور المهنة</li>
+                        <li>خدمة المجتمع وإتاحة المهنة للجمهور</li>
+                        <li>تنمية المعرفة واستخدامها</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>الجزء السادس — المسئولية تجاه المجتمع الأوسع</h3>
+                    <ul>
+                        <li>الرعاية الاجتماعية الشاملة</li>
+                        <li>المشاركة الجماهيرية</li>
+                        <li>الطوارئ العامة</li>
+                        <li>العمل الاجتماعي والسياسي</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">المستويات الأخلاقية الستة للأخصائيين
+                تجاه العملاء</h3>
+            <ol class="num-list">
+                <li><strong>التعهد والالتزام للعملاء:</strong> تعزيز الرفاهية ومحور الاهتمام</li>
+                <li><strong>حق العملاء في تقرير مصيرهم:</strong> احترام العملاء ووضع خطة التدخل</li>
+                <li><strong>الاتفاق المعلن مع العملاء:</strong> لغة واضحة ومفهومة للعملاء</li>
+                <li><strong>الكفاءة والاختصاص المهني:</strong> تقديم الخدمة بكفاءة فقط ضمن نطاق تأهيلهم</li>
+                <li><strong>الكفاءة في فهم الثقافات والاختلاف:</strong> فهم الثقافة ووظائفهم في السلوك الإنساني</li>
+                <li><strong>السرية والخصوصية:</strong> احترام حق العملاء في السرية ومنع الحصول على معلومات غير ضرورية
+                </li>
+            </ol>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">مبادئ الميثاق الدولي للأخصائيين —
+                الاتحاد الدولي</h3>
+            <ol class="num-list">
+                <li>يتمتع كل كائن بشري بقيمة منفردة عن الأصل أو الجنس أو المعتقدات أو الانتماء العرقي</li>
+                <li>كل فرد من الأفراد لديه حق التعدي على نفس الحقوق المكفولة للآخرين</li>
+                <li>على كل مجتمع أياً كانت صورته أن يعمل على توفير أقصى قدر من الميزات لكافة أعضائه</li>
+                <li>الأخصائي الاجتماعي المهني عليه مسئولية تكريس المعارف والمهارات الموضوعية لمساعدة الأفراد والجماعات
+                    والمجتمعات في التنمية</li>
+                <li>يلتزم الأخصائي الاجتماعي المهني بالخدمة التي يقدمها</li>
+            </ol>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">قيم ميثاق الخدمة الاجتماعية
+                البريطانية (6 قيم جوهرية)</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>1. الخدمة</h3>
+                </div>
+                <div class="card">
+                    <h3>2. العدالة الاجتماعية</h3>
+                </div>
+                <div class="card">
+                    <h3>3. كرامة قيمة الإنسان</h3>
+                </div>
+                <div class="card">
+                    <h3>4. أهمية العلاقات الإنسانية</h3>
+                </div>
+                <div class="card">
+                    <h3>5. الاستقامة والأمانة</h3>
+                </div>
+                <div class="card">
+                    <h3>6. الكفاءة</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= CHAPTER 4 ======= -->
+        <div id="ch4" class="section">
+            <h2 class="section-title">الفصل الرابع — ما هي القيم والأخلاقيات للخدمة الاجتماعية</h2>
+
+            <div class="mindmap-container">
+                <div class="mindmap-title">🧠 الخريطة الذهنية — الفصل الرابع</div>
+                <div class="mindmap-center">
+                    <div class="mm-root">القيم والأخلاقيات للخدمة الاجتماعية</div>
+                    <div class="mm-branches">
+                        <div class="mm-branch green">
+                            <div class="mm-branch-title">📌 ما هي القيم</div>
+                            <div class="mm-leaf">تعريف القيم<br>أهم قيم الأخصائي<br>الميثاق القيمي للمهنة</div>
+                        </div>
+                        <div class="mm-branch teal">
+                            <div class="mm-branch-title">📌 أهمية القيم والأخلاقيات</div>
+                            <div class="mm-leaf">تحديد مسئوليات الأخصائي<br>تحديد مستويات السلوك<br>حماية العملاء</div>
+                        </div>
+                        <div class="mm-branch orange">
+                            <div class="mm-branch-title">📌 الميثاق الأخلاقي</div>
+                            <div class="mm-leaf">الأساس القيمي<br>الأساس المهاري<br>الأساس المعرفي</div>
+                        </div>
+                        <div class="mm-branch purple">
+                            <div class="mm-branch-title">📌 ميثاق أخلاقيات مهنة التعليم</div>
+                            <div class="mm-leaf">الأنظمة التربوية<br>مجال الطلبة<br>مجال الزملاء والمهنة</div>
+                        </div>
+                        <div class="mm-branch blue">
+                            <div class="mm-branch-title">📌 أهم قيم الأخصائي</div>
+                            <div class="mm-leaf">العدالة الاجتماعية<br>الكرامة الإنسانية<br>التعاون — المشاركة</div>
+                        </div>
+                        <div class="mm-branch pink">
+                            <div class="mm-branch-title">📌 ميثاق التنمية المستدامة</div>
+                            <div class="mm-leaf">الوعي — الالتزام<br>الدعم — الإيمان<br>التعلم المستمر</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <strong>ينبغي على جميع الأخصائيين الاجتماعيين الاسترشاد بما يلي:</strong>
+                القيمة الأساسية للخدمة الاجتماعية هي عمل الأخصائيين الاجتماعيين لمساعدة الناس المحتاجين ومعالجة المشاكل
+                الاجتماعية باعتماد على المعارف والقيم والمهارات اللازمة.
+            </div>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">أهم قيم الأخصائي الاجتماعي ليلتزم بها
+            </h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">⚖️</div>
+                    <h3>قيمة العدالة الاجتماعية</h3>
+                    <p>قيمة أخلاقية تدور حول الإيمان بالعدالة الاجتماعية وتدعم جهود الثلاث بطرأها المشكلات المتعلقة
+                        بالمستضعفين والمستضعفين وذوي الحاجة في تحقيق إشباع احتياجاتهم وحل مشكلاتهم.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🌟</div>
+                    <h3>قيمة الكرامة الإنسانية</h3>
+                    <p>لا تعترف الخدمة الاجتماعية بفلسفة البقاء للأصلح لأنها تؤمن بأن الإنسان خُلق مكرم وبكرامته في
+                        الجماعات في المجتمع سواء كانوا أفراداً أو جماعات ضعيفة.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🤝</div>
+                    <h3>قيمة التعاون</h3>
+                    <p>يشترك جميع البشر في التعاون بوصفه صفة أساسية في فطرتهم فتؤمن الخدمة الاجتماعية بإمكانية تعاون
+                        الفئات الاجتماعية لتضامن الاجتماعي لإشباع احتياجاتهم وحل ما يواجهها من مشكلات.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🗣️</div>
+                    <h3>قيمة المسئولية الاجتماعية</h3>
+                    <p>تقوم على جانبين: (أ) حقوق يجب توفيرها للأفراد المجتمع من حقوق معنوية وامادية واقتصادية واجتماعية،
+                        (ب) واجبات يجب على الأفراد القيام بها والالتزام بالعمل بكفاءة ونجاح.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🌱</div>
+                    <h3>قيمة المشاركة</h3>
+                    <p>تؤمن الخدمة الاجتماعية بقيمة المشاركة بالقول أو الفعل أو المجهود أو المال وتؤمن الخدمة الاجتماعية
+                        بأن المشاركة المادية ليست في قيمتها الأهمية.</p>
+                </div>
+            </div>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">أهمية القيم والأخلاقيات للخدمة
+                الاجتماعية</h3>
+            <ol class="num-list">
+                <li>تحديد مسئوليات الأخصائي الاجتماعي في استخدام البناء المعرفي وتنميته وتطويره لتنظيم موارد المجتمع
+                    لتدعيم الوجود الإنساني لجميع العملاء</li>
+                <li>تحديد مستويات السلوك المهني للأخصائيين الاجتماعيين في علاقاتهم المهنية مع الذين يؤدون لهم الخدمة من
+                    المؤسسات</li>
+                <li>تمثل القيم والأخلاقيات المهنية الإطار الذي في ضوئه يحكم الأخصائي الاجتماعي على المواقف المختلفة
+                    للممارسة المهنية</li>
+                <li>تبرز أهمية القيم والأخلاقيات المهنية ويترتب دوراً هاماً على القرارات الإستراتيجية التي يتخذها
+                    الأخصائيون في المواقف المتعددة للممارسة المهنية</li>
+                <li>إن وجود القيم والأخلاقيات المهنية تعتبر بمثابة أساس لحماية العملاء الذين يتعاملون مع الأخصائي
+                    الاجتماعي من الاستغلال أو سوء التصرف</li>
+            </ol>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">ميثاق أخلاقيات مهنة التعليم — أقسام
+                ميثاق التعليم</h3>
+            <div class="accordion">
+                <div class="acc-item">
+                    <div class="acc-header" onclick="toggleAcc(this)">
+                        <span>أولاً: مجال الأنظمة التربوية والتشمل</span>
+                        <span class="acc-arrow">▼</span>
+                    </div>
+                    <div class="acc-body">
+                        <ol class="num-list">
+                            <li>الإلتزام بالقيم الإنسانية وإدراكة القضايا المحلية الوطنية والعالمية عامة</li>
+                            <li>إدراك فلسفة التعليم العام وأهدافه والعمل على تحقيقها</li>
+                            <li>تحقيق التوازن بين مقومات الشخصية الوطنية من جانب، وتعزيز الانفتاح على الثقافات العالمية
+                            </li>
+                            <li>إنجاز مسئولياته المهنية بكل أمانة وصدق وإخلاص</li>
+                            <li>استمرارية التدريب بالتأهيل</li>
+                            <li>الإلتزام بالقرارات المنظمة واللوائح التنظيمية المعمول بها</li>
+                            <li>المحافظة على ممتلكات المدرسة والممتلكات العامة</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="acc-item">
+                    <div class="acc-header" onclick="toggleAcc(this)">
+                        <span>ثانياً: مجال الطلبة ويشمل</span>
+                        <span class="acc-arrow">▼</span>
+                    </div>
+                    <div class="acc-body">
+                        <ol class="num-list">
+                            <li>احترام الطلبة وتقديرهم والمساواة بينهم في مبدأ التقدير والتقويم</li>
+                            <li>غرس الثقة بالنفس والتشجيع على مبدأ الحوار والنقاش ونحوها من القيم في نفوس الطلبة</li>
+                            <li>غرس اتجاهات إيجابية نحو التعلم الذاتي</li>
+                            <li>غرس المسئولية الوطنية والاجتماعية في نفوس الطلبة</li>
+                            <li>الاهتمام بحقوق الملكية الفكرية وتعريف الطلبة بمفاهيمها</li>
+                            <li>اعداد برامج وأنشطة من شأنها أن تتحدى تفكير الطلبة بهدف الارتقاء بمستوياتهم التعليمية
+                            </li>
+                            <li>المحافظة على سلامة الطلاب وحمايتهم من أي أذى أو ضار</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">الميثاق الأخلاقي في ميدان التنمية
+                المستدامة</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">💡</div>
+                    <h3>الوعي</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔗</div>
+                    <h3>الالتزام</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🌿</div>
+                    <h3>الإيمان</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🤲</div>
+                    <h3>الدعم</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📚</div>
+                    <h3>التعلم المستمر</h3>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔄</div>
+                    <h3>التقويم المستمر</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= CHAPTER 5 ======= -->
+        <div id="ch5" class="section">
+            <h2 class="section-title">الفصل الخامس — الخدمة الاجتماعية الإلكترونية وأخلاقيات مجال المسنين</h2>
+
+            <div class="mindmap-container">
+                <div class="mindmap-title">🧠 الخريطة الذهنية — الفصل الخامس</div>
+                <div class="mindmap-center">
+                    <div class="mm-root">الفصل الخامس: الخدمة الإلكترونية والمسنون</div>
+                    <div class="mm-branches">
+                        <div class="mm-branch green">
+                            <div class="mm-branch-title">💻 الخدمة الإلكترونية</div>
+                            <div class="mm-leaf">14 معياراً<br>الأخلاق والقيم<br>التكنولوجيا والوصول</div>
+                        </div>
+                        <div class="mm-branch teal">
+                            <div class="mm-branch-title">👴 مجال المسنين</div>
+                            <div class="mm-leaf">دراسة ثروت شرقاوي<br>أهداف الممارسة<br>الأخلاقيات المهنية</div>
+                        </div>
+                        <div class="mm-branch orange">
+                            <div class="mm-branch-title">📱 معايير الخدمة الإلكترونية</div>
+                            <div class="mm-leaf">الأخلاق والقيم<br>الوصول والتكنولوجيا<br>الكفاءة الثقافية</div>
+                        </div>
+                        <div class="mm-branch purple">
+                            <div class="mm-branch-title">🔒 السرية والخصوصية</div>
+                            <div class="mm-leaf">حماية بيانات العملاء<br>التوثيق والتسجيل<br>ضمانات إلكترونية</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 style="color:var(--gold-light);margin:25px 0 15px;font-size:18px;">معايير أخلاقيات ممارسة الخدمة
+                الاجتماعية الإلكترونية (14 معياراً)</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>1. الأخلاق والقيم</h3>
+                    <p>على الأخصائيين الاجتماعيين عند تقديم الخدمات عن طريق الهاتف أو أي وسيلة إلكترونية أخرى التعامل
+                        أخلاقياً، وضمان الكفاءة المهنية، وحماية العملاء، وإعلاء قيم المهنة.</p>
+                </div>
+                <div class="card">
+                    <h3>2. الوصول</h3>
+                    <p>يمكن للأخصائيين الاجتماعيين الوصول إلى نظم التقنية المناسبة لضمان الممارسة المهنية واتخاذ
+                        الإجراءات اللازمة لضمان وصول العميل إليها.</p>
+                </div>
+                <div class="card">
+                    <h3>3. الكفاءة الثقافية والأفراد المعرضين للخطر</h3>
+                    <p>يجب على الأخصائيين الاجتماعيين تحديد وتطوير الأساليب المناسبة، والمهارات والتقنيات عبر الإنترنت
+                        التي تمكنهم من فهم ثقافة العملاء وثقافة المهمين في بيئاتهم.</p>
+                </div>
+                <div class="card">
+                    <h3>4. الكفاءة الفنية</h3>
+                    <p>يتطلب من الأخصائيين الاجتماعيين أن يكونوا على قدر من المعرفة في استخدام المهارات، والأدوات
+                        اللازمة للممارسة المهنية، والأخلاقية، والتقنية.</p>
+                </div>
+                <div class="card">
+                    <h3>5. الكفاءة التنظيمية</h3>
+                    <p>يجب على الأخصائيين الاجتماعيين الذين يستخدمون الوسائل الإلكترونية لتقديم الخدمات الاجتماعية أن
+                        يظهروا جهوداً دقيقة للتحقق من هوية العميل ومعلومات الاتصال.</p>
+                </div>
+                <div class="card">
+                    <h3>6. الكفاءة السريرية (الإكلينيكية)</h3>
+                    <p>يجب على الأخصائي الاجتماعي أن يسعى إلى ذلك بقصاري جهده للبقاء على دراية بديناميكية العلاقات مع
+                        العملاء عبر الإنترنت، ومزاياها وعيوب عدم التواصل وجهاً لوجه.</p>
+                </div>
+                <div class="card">
+                    <h3>7. كفاءة الممارسة</h3>
+                    <p>يجب على الأخصائيين الاجتماعيين الذين يمارسون الخدمة الاجتماعية الإلكترونية أن يتلقوا التعليم
+                        المناسب، والدراسة والتدريب.</p>
+                </div>
+                <div class="card">
+                    <h3>8. التحديد والتحقق</h3>
+                    <p>يجب على الأخصائيين الاجتماعيين الذين يستخدمون الوسائل الإلكترونية لتقديم الخدمات الاجتماعية أن
+                        يظهروا أنفسهم للعملاء بدقة، ويبذلون جهوداً دقيقة للتحقق من هوية العميل ومعلومات الاتصال.</p>
+                </div>
+                <div class="card">
+                    <h3>9. الخصوصية والسرية والتوثيق والأمان</h3>
+                    <p>يجب على الأخصائيين الاجتماعيين الذين يستخدمون التطبيقات الإلكترونية، مع ممارستهم لجميع الخدمات،
+                        توفير ضمانات خاصة لحماية معلومات العملاء في السجل الإلكتروني.</p>
+                </div>
+                <div class="card">
+                    <h3>10. إدارة المخاطر</h3>
+                    <p>يجب على الأخصائيين الاجتماعيين تقديم الخدمات من خلال استخدام الهاتف أو أي وسيلة إلكترونية أخرى
+                        ليضمنوا سلامة هذه الإجراءات بجودة عالية، وحماية العملاء، وأخلاقياتها.</p>
+                </div>
+                <div class="card">
+                    <h3>11. الدعوة والعمل الاجتماعي</h3>
+                    <p>يجب على الأخصائيين الاجتماعيين استخدام التقنية لزيادة معرفة المجتمعات المحلية حول السياسات التي
+                        سوف يستفيد منها كل من الأفراد والجماعات والمجتمعات.</p>
+                </div>
+                <div class="card">
+                    <h3>12. المرجعية الإدارية</h3>
+                    <p>يجب على الأخصائي الاجتماعي الإطلاع على كل ما يتعلق بالتقنية من شأنها أن تقدم الخدمات والبرامج
+                        بجودة عالية، والاستثمار فيها.</p>
+                </div>
+                <div class="card">
+                    <h3>13. البحث</h3>
+                    <p>يجب على الأخصائيين الاجتماعيين إجراء وتقييم، ونشر الأعمال البحثية، أو تنفيذ الأبحاث البحثية
+                        والتقنية.</p>
+                </div>
+                <div class="card">
+                    <h3>14. معيار التعليم المستمر</h3>
+                    <p>يجب على الأخصائيين الاجتماعيين التمسك بمعايير الخدمة الاجتماعية الإلكترونية للتعليم المهني
+                        المستمر، واتباع قوانين الترخيص المعمول بها.</p>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <strong>2. أخلاقيات ممارسة مهنة الخدمة الاجتماعية في مجال المسنين</strong><br>
+                قام عماد ثروت شرقاوي حسن بإعداد دراسة عن الالتزام عن أخصائي الجماعة وتحسين نوعية الحياة للمسنين.
+            </div>
+        </div>
+
+        <!-- ======= QUIZ 1 ======= -->
+        <div id="q1" class="section">
+            <h2 class="section-title">✏️ أسئلة على الفصل الأول</h2>
+            <div id="quiz1-score" class="quiz-score"></div>
+            <div class="quiz-container" id="quiz1">
+
+                <div class="quiz-question" data-correct="ب">
+                    <div class="q-text"><span class="q-num">1</span> القيم النظرية تتسم بأنها:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ب',1)"><span class="option-letter">أ</span>البحث
+                            الدائم عن الربح والثروات</div>
+                        <div class="option" onclick="selectOption(this,'ب',1)"><span class="option-letter">ب</span>رغبة
+                            الفرد بالتعلم واكتشاف المعلومات والبحث عن مصادرها والنظر للأمور بموضوعية</div>
+                        <div class="option" onclick="selectOption(this,'ب',1)"><span
+                                class="option-letter">ج</span>الالتزام بتعاليم الدين وحرصه على عمل الخير</div>
+                        <div class="option" onclick="selectOption(this,'ب',1)"><span class="option-letter">د</span>البحث
+                            عن القوة والسلطة</div>
+                    </div>
+                    <div class="explanation">القيم النظرية: رغبة الفرد بالتعلم وسعيه نحو اكتشاف المعلومات والبحث عن
+                        مصادرها ويتصف صاحب القيم النظرية بقدرته على النقد والنظر للأمور بموضوعية مثل الطموح العلمي،
+                        البحث العلمي، التسامح الفكري.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="أ">
+                    <div class="q-text"><span class="q-num">2</span> من أساليب تكوين القيم:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'أ',2)"><span
+                                class="option-letter">أ</span>الإشباع — القوانين — الإعلام — الدين — القدوة الصالحة
+                        </div>
+                        <div class="option" onclick="selectOption(this,'أ',2)"><span
+                                class="option-letter">ب</span>الإشباع — القوانين — التعليم — الدين — القدوة</div>
+                        <div class="option" onclick="selectOption(this,'أ',2)"><span
+                                class="option-letter">ج</span>الإشباع — العمل — الإعلام — الثقافة — القدوة</div>
+                        <div class="option" onclick="selectOption(this,'أ',2)"><span
+                                class="option-letter">د</span>الإيمان — القوانين — الإعلام — الدين — الأسرة</div>
+                    </div>
+                    <div class="explanation">أساليب تكوين القيم الخمسة هي: ١. الإشباع ٢. القوانين ٣. الإعلام ٤. الدين ٥.
+                        القدوة الصالحة.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="ج">
+                    <div class="q-text"><span class="q-num">3</span> الفرق بين القيمة والدافع هو:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ج',3)"><span
+                                class="option-letter">أ</span>القيمة وصفية والدافع وجوبي</div>
+                        <div class="option" onclick="selectOption(this,'ج',3)"><span class="option-letter">ب</span>لا
+                            فرق بينهما تماماً</div>
+                        <div class="option" onclick="selectOption(this,'ج',3)"><span
+                                class="option-letter">ج</span>القيمة تتسم بالوجوبية (يجب) بينما الدافع وصفي</div>
+                        <div class="option" onclick="selectOption(this,'ج',3)"><span
+                                class="option-letter">د</span>الدافع أكثر ثباتاً من القيمة</div>
+                    </div>
+                    <div class="explanation">الفرق بين القيمة والدافع: القيمة من النوع المطلق وتتسم بالوجوبية (يجب أن
+                        يقول البعض أن هذا أفضل)، بينما الدافع وصفي (حالة شعورية تدفع الكائن نحو هدف معين).</div>
+                </div>
+
+                <div class="quiz-question" data-correct="د">
+                    <div class="q-text"><span class="q-num">4</span> المفهوم الذي يعني "إدراك الاعتماد المتبادل بين
+                        الكائنات البشرية والتسليم بحقوقه كحقوقه تماماً" هو:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'د',4)"><span
+                                class="option-letter">أ</span>الكرامة الإنسانية</div>
+                        <div class="option" onclick="selectOption(this,'د',4)"><span
+                                class="option-letter">ب</span>العدالة</div>
+                        <div class="option" onclick="selectOption(this,'د',4)"><span class="option-letter">ج</span>حرية
+                            الاختيار</div>
+                        <div class="option" onclick="selectOption(this,'د',4)"><span
+                                class="option-letter">د</span>المسئولية الاجتماعية</div>
+                    </div>
+                    <div class="explanation">المسئولية: وهي إدراك الاعتماد المتبادل بين الكائنات البشرية والتسليم بحقوقه
+                        كحقوقه تماماً — وبفكرة الأخوة جميعاً — بمعنى أن كل شخص مسئول لأخيه الإنسان الصحة العقلية.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="ب">
+                    <div class="q-text"><span class="q-num">5</span> الميثاق الأخلاقي صدر عام:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ب',5)"><span class="option-letter">أ</span>1975
+                        </div>
+                        <div class="option" onclick="selectOption(this,'ب',5)"><span class="option-letter">ب</span>1979
+                        </div>
+                        <div class="option" onclick="selectOption(this,'ب',5)"><span class="option-letter">ج</span>1985
+                        </div>
+                        <div class="option" onclick="selectOption(this,'ب',5)"><span class="option-letter">د</span>1990
+                        </div>
+                    </div>
+                    <div class="explanation">الميثاق الأخلاقي للخدمة الاجتماعية وضعته الجمعية القومية للأخصائيين
+                        الاجتماعيين (Nasw) وصدر هذا الميثاق عام 1979م.</div>
+                </div>
+
+            </div>
+            <button class="btn-check" onclick="checkQuiz('quiz1','quiz1-score')">✔ تحقق من الإجابات</button>
+        </div>
+
+        <!-- ======= QUIZ 2 ======= -->
+        <div id="q2" class="section">
+            <h2 class="section-title">✏️ أسئلة على الفصل الثاني</h2>
+            <div id="quiz2-score" class="quiz-score"></div>
+            <div class="quiz-container" id="quiz2">
+
+                <div class="quiz-question" data-correct="أ">
+                    <div class="q-text"><span class="q-num">1</span> من أبرز الحقائق التي أدت لظهور الخدمة الاجتماعية في
+                        المجتمع الأمريكي:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'أ',6)"><span class="option-letter">أ</span>ظروف
+                            ووقائع المجتمع الأمريكي هو الذي أدى إلى ظهور مهنة الخدمة الاجتماعية كمهنة مجتمع</div>
+                        <div class="option" onclick="selectOption(this,'أ',6)"><span class="option-letter">ب</span>قرار
+                            حكومي بإنشاء الخدمة الاجتماعية</div>
+                        <div class="option" onclick="selectOption(this,'أ',6)"><span class="option-letter">ج</span>تقليد
+                            المجتمعات الأوروبية</div>
+                        <div class="option" onclick="selectOption(this,'أ',6)"><span class="option-letter">د</span>توصية
+                            من منظمة الأمم المتحدة</div>
+                    </div>
+                    <div class="explanation">ظروف ووقائع المجتمع الأمريكي هو الذي أدى إلى ظهور مهنة الخدمة الاجتماعية
+                        كمهنة مجتمع، حيث كان ظهورها استجابة أصيلة لظروف وواقع هذا المجتمع.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="ب">
+                    <div class="q-text"><span class="q-num">2</span> حق تقرير المصير في الخدمة الاجتماعية يعني:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ب',7)"><span class="option-letter">أ</span>حق
+                            الأخصائي في اتخاذ القرارات نيابة عن العميل</div>
+                        <div class="option" onclick="selectOption(this,'ب',7)"><span
+                                class="option-letter">ب</span>الاعتراف بحق الإنسان في أن يحيا الحياة التي يختارها لنفسه
+                            وفق قيمه ومعتقداته</div>
+                        <div class="option" onclick="selectOption(this,'ب',7)"><span class="option-letter">ج</span>حق
+                            المجتمع في التحكم بمصير أفراده</div>
+                        <div class="option" onclick="selectOption(this,'ب',7)"><span class="option-letter">د</span>حق
+                            المؤسسة في تحديد أهداف العميل</div>
+                    </div>
+                    <div class="explanation">حق تقرير المصير: مصطلح يشير إلى الاعتراف بحق الإنسان في أن يحيا الحياة التي
+                        يختارها لنفسه، وأن يتخذ قراراته في ضوء قيمه ومعتقداته.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="ج">
+                    <div class="q-text"><span class="q-num">3</span> من مقومات مهنة الخدمة الاجتماعية الأساسية:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ج',8)"><span class="option-letter">أ</span>الربح
+                            والكسب المادي</div>
+                        <div class="option" onclick="selectOption(this,'ج',8)"><span
+                                class="option-letter">ب</span>السيطرة والتحكم بالعملاء</div>
+                        <div class="option" onclick="selectOption(this,'ج',8)"><span class="option-letter">ج</span>قوة
+                            العميل — حق تقرير المصير — العدالة — الكرامة الإنسانية</div>
+                        <div class="option" onclick="selectOption(this,'ج',8)"><span class="option-letter">د</span>الجمع
+                            بين العلم والدين فقط</div>
+                    </div>
+                    <div class="explanation">مقومات مهنة الخدمة الاجتماعية الأساسية هي: قوة العميل — حق تقرير المصير —
+                        العدالة — الكرامة الإنسانية — المسئولية الاجتماعية.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="د">
+                    <div class="q-text"><span class="q-num">4</span> اللمسات الخاصة بالخدمة الاجتماعية تشمل:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'د',9)"><span class="option-letter">أ</span>فقط
+                            مساعدة الفقراء</div>
+                        <div class="option" onclick="selectOption(this,'د',9)"><span class="option-letter">ب</span>فقط
+                            تقديم المساعدات المادية</div>
+                        <div class="option" onclick="selectOption(this,'د',9)"><span class="option-letter">ج</span>علاج
+                            المرضى نفسياً فقط</div>
+                        <div class="option" onclick="selectOption(this,'د',9)"><span
+                                class="option-letter">د</span>مساعدة الناس لينموا — تنمية قدراتهم — إحداث التغيير —
+                            إنشاء برامج — تنمية الوعي</div>
+                    </div>
+                    <div class="explanation">اللمسات الخاصة بالخدمة الاجتماعية تشمل: مساعدة الناس لينموا في اتجاهات
+                        معينة — تنمية قدرات أفراد المجتمع — المساهمة في إحداث التغيير — إنشاء برامج جديدة — تنمية الوعي
+                        الاجتماعي — العمل على مواجهة المشكلات.</div>
+                </div>
+
+            </div>
+            <button class="btn-check" onclick="checkQuiz('quiz2','quiz2-score')">✔ تحقق من الإجابات</button>
+        </div>
+
+        <!-- ======= QUIZ 3 ======= -->
+        <div id="q3" class="section">
+            <h2 class="section-title">✏️ أسئلة على الفصل الثالث</h2>
+            <div id="quiz3-score" class="quiz-score"></div>
+            <div class="quiz-container" id="quiz3">
+
+                <div class="quiz-question" data-correct="ب">
+                    <div class="q-text"><span class="q-num">1</span> الميثاق الأخلاقي للأخصائيين الاجتماعيين في الولايات
+                        المتحدة صدر عن:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ب',10)"><span
+                                class="option-letter">أ</span>الاتحاد الدولي للأخصائيين الاجتماعيين</span></div>
+                        <div class="option" onclick="selectOption(this,'ب',10)"><span
+                                class="option-letter">ب</span>الجمعية القومية للأخصائيين الاجتماعيين بالولايات المتحدة
+                            الأمريكية</div>
+                        <div class="option" onclick="selectOption(this,'ب',10)"><span
+                                class="option-letter">ج</span>المجلس المركزي للتعليم والتدريب في بريطانيا</div>
+                        <div class="option" onclick="selectOption(this,'ب',10)"><span
+                                class="option-letter">د</span>الجمعية الكندية للأخصائيين الاجتماعيين</div>
+                    </div>
+                    <div class="explanation">مبادئ الميثاق الأخلاقي للأخصائيين الاجتماعيين في الولايات المتحدة هي مبادئ
+                        أقرتها الجمعية القومية للأخصائيين الاجتماعيين بالولايات المتحدة الأمريكية.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="أ">
+                    <div class="q-text"><span class="q-num">2</span> كم عدد أجزاء الميثاق الأخلاقي للأخصائيين
+                        الاجتماعيين الأمريكيين؟</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'أ',11)"><span class="option-letter">أ</span>6
+                            أجزاء</div>
+                        <div class="option" onclick="selectOption(this,'أ',11)"><span class="option-letter">ب</span>4
+                            أجزاء</div>
+                        <div class="option" onclick="selectOption(this,'أ',11)"><span class="option-letter">ج</span>8
+                            أجزاء</div>
+                        <div class="option" onclick="selectOption(this,'أ',11)"><span class="option-letter">د</span>10
+                            أجزاء</div>
+                    </div>
+                    <div class="explanation">الميثاق الأخلاقي للأخصائيين الاجتماعيين يتكون من 6 أجزاء: ١-سلوك وتصرف
+                        الأخصائي ٢-مسئوليته تجاه العملاء ٣-تجاه الزملاء ٤-تجاه أصحاب العمل ٥-تجاه مهنة الخدمة الاجتماعية
+                        ٦-تجاه المجتمع الأوسع.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="ج">
+                    <div class="q-text"><span class="q-num">3</span> القيم الجوهرية الستة للميثاق البريطاني للخدمة
+                        الاجتماعية تشمل:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ج',12)"><span
+                                class="option-letter">أ</span>الخدمة — العدالة — الكرامة — الإخلاص — الكفاءة — المساواة
+                        </div>
+                        <div class="option" onclick="selectOption(this,'ج',12)"><span
+                                class="option-letter">ب</span>الخدمة — العدالة — الكرامة — الأمانة — الرحمة — الكفاءة
+                        </div>
+                        <div class="option" onclick="selectOption(this,'ج',12)"><span
+                                class="option-letter">ج</span>الخدمة — العدالة الاجتماعية — كرامة الإنسان — أهمية
+                            العلاقات الإنسانية — الاستقامة والأمانة — الكفاءة</div>
+                        <div class="option" onclick="selectOption(this,'ج',12)"><span
+                                class="option-letter">د</span>الخدمة — العدالة — الحرية — المساواة — الكفاءة — الأمانة
+                        </div>
+                    </div>
+                    <div class="explanation">قيم ميثاق الخدمة الاجتماعية البريطانية الست هي: ١.الخدمة ٢.العدالة
+                        الاجتماعية ٣.كرامة قيمة الإنسان ٤.أهمية العلاقات الإنسانية ٥.الاستقامة والأمانة ٦.الكفاءة.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="ب">
+                    <div class="q-text"><span class="q-num">4</span> الميثاق الكندي للأخصائيين الاجتماعيين صدر عام:
+                    </div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ب',13)"><span class="option-letter">أ</span>1990
+                        </div>
+                        <div class="option" onclick="selectOption(this,'ب',13)"><span class="option-letter">ب</span>1994
+                        </div>
+                        <div class="option" onclick="selectOption(this,'ب',13)"><span class="option-letter">ج</span>1999
+                        </div>
+                        <div class="option" onclick="selectOption(this,'ب',13)"><span class="option-letter">د</span>2000
+                        </div>
+                    </div>
+                    <div class="explanation">قامت الجمعية الكندية للأخصائيين الاجتماعيين بنشر هذا الميثاق الأخلاقي في
+                        عام ١٩٩٤.</div>
+                </div>
+
+            </div>
+            <button class="btn-check" onclick="checkQuiz('quiz3','quiz3-score')">✔ تحقق من الإجابات</button>
+        </div>
+
+        <!-- ======= QUIZ 4 ======= -->
+        <div id="q4" class="section">
+            <h2 class="section-title">✏️ أسئلة على الفصل الرابع</h2>
+            <div id="quiz4-score" class="quiz-score"></div>
+            <div class="quiz-container" id="quiz4">
+
+                <div class="quiz-question" data-correct="ج">
+                    <div class="q-text"><span class="q-num">1</span> أهمية القيم والأخلاقيات للخدمة الاجتماعية تشمل:
+                    </div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ج',14)"><span
+                                class="option-letter">أ</span>تحديد رواتب الأخصائيين فقط</div>
+                        <div class="option" onclick="selectOption(this,'ج',14)"><span
+                                class="option-letter">ب</span>إلزام العملاء بالالتزام بالمهنة</div>
+                        <div class="option" onclick="selectOption(this,'ج',14)"><span
+                                class="option-letter">ج</span>تحديد مسئوليات الأخصائي، مستويات السلوك المهني، حماية
+                            العملاء من الاستغلال</div>
+                        <div class="option" onclick="selectOption(this,'ج',14)"><span
+                                class="option-letter">د</span>تحديد مواعيد العمل فقط</div>
+                    </div>
+                    <div class="explanation">أهمية القيم والأخلاقيات تشمل: تحديد مسئوليات الأخصائي — تحديد مستويات
+                        السلوك المهني — تمثل الإطار المرجعي للحكم — تبرز أهمية القرارات الإستراتيجية — حماية العملاء من
+                        الاستغلال وسوء التصرف.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="أ">
+                    <div class="q-text"><span class="q-num">2</span> الخدمة الاجتماعية تؤمن بقيمة الكرامة الإنسانية
+                        لأنها:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'أ',15)"><span class="option-letter">أ</span>لا
+                            تعترف بفلسفة البقاء للأصلح وتؤمن بأن الإنسان خُلق مكرم</div>
+                        <div class="option" onclick="selectOption(this,'أ',15)"><span
+                                class="option-letter">ب</span>تعتقد أن الكرامة حق للأقوياء فقط</div>
+                        <div class="option" onclick="selectOption(this,'أ',15)"><span class="option-letter">ج</span>تتبع
+                            فلسفة الاختيار الطبيعي</div>
+                        <div class="option" onclick="selectOption(this,'أ',15)"><span class="option-letter">د</span>تعطي
+                            الأولوية للمجتمع على الفرد</div>
+                    </div>
+                    <div class="explanation">قيمة الكرامة الإنسانية: لا تعترف الخدمة الاجتماعية بفلسفة البقاء للأصلح
+                        لأنها تؤمن بأن الإنسان خُلق مكرم وبكرامته في الجماعات في المجتمع سواء كانوا أفراداً أو جماعات
+                        ضعيفة.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="ب">
+                    <div class="q-text"><span class="q-num">3</span> الميثاق الأخلاقي للخدمة الاجتماعية تضمن ست قيم
+                        جوهرية أهمها:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ب',16)"><span
+                                class="option-letter">أ</span>الربح — المال — العدالة — الأمانة — الكفاءة — الخبرة</div>
+                        <div class="option" onclick="selectOption(this,'ب',16)"><span
+                                class="option-letter">ب</span>الخدمة — العدالة الاجتماعية — كرامة الإنسان — أهمية
+                            العلاقات الإنسانية — الاستقامة والأمانة — الكفاءة</div>
+                        <div class="option" onclick="selectOption(this,'ب',16)"><span
+                                class="option-letter">ج</span>الإيمان — العمل — التضحية — الولاء — الشجاعة — الاتساق
+                        </div>
+                        <div class="option" onclick="selectOption(this,'ب',16)"><span
+                                class="option-letter">د</span>الحرية — المساواة — الأخوة — العدل — الرحمة — الصبر</div>
+                    </div>
+                    <div class="explanation">الست قيم الجوهرية في الميثاق الأخلاقي: ١.الخدمة ٢.العدالة الاجتماعية
+                        ٣.كرامة الإنسان وقيمته ٤.أهمية العلاقات الإنسانية ٥.الاستقامة والأمانة ٦.الكفاءة.</div>
+                </div>
+
+            </div>
+            <button class="btn-check" onclick="checkQuiz('quiz4','quiz4-score')">✔ تحقق من الإجابات</button>
+        </div>
+
+        <!-- ======= COMPREHENSIVE ======= -->
+        <div id="comprehensive" class="section">
+            <h2 class="section-title">🎯 الأسئلة الشاملة (صح وغلط + اختيار من متعدد)</h2>
+
+            <h3 style="color:var(--gold-light);margin:0 0 15px;font-size:17px;">📝 أسئلة صح وغلط — من أسئلة الكتاب</h3>
+            <div id="tf-score" class="quiz-score"></div>
+
+            <div class="quiz-container" id="tfquiz">
+
+                <div class="quiz-question">
+                    <div class="q-text"><span class="q-num">1</span> القيم النظرية هي رغبة الفرد بالتعلم واكتشاف
+                        المعلومات والبحث عن مصادرها</div>
+                    <div class="tf-options">
+                        <button class="tf-btn" onclick="selectTF(this,'صح',17)">✓ صح</button>
+                        <button class="tf-btn" onclick="selectTF(this,'خطأ',17)">✗ خطأ</button>
+                    </div>
+                    <div class="explanation">صح — القيم النظرية هي رغبة الفرد بالتعلم واكتشاف المعلومات والبحث عن
+                        مصادرها ويتصف صاحبها بقدرته على النقد والنظر للأمور بموضوعية.</div>
+                </div>
+
+                <div class="quiz-question">
+                    <div class="q-text"><span class="q-num">2</span> القيم الدينية هي إلتزام الإنسان بتعاليم الدين وحرصه
+                        على عمل الخير لاكتساب الثواب والبعد عن العقاب</div>
+                    <div class="tf-options">
+                        <button class="tf-btn" onclick="selectTF(this,'صح',18)">✓ صح</button>
+                        <button class="tf-btn" onclick="selectTF(this,'خطأ',18)">✗ خطأ</button>
+                    </div>
+                    <div class="explanation">صح — القيم الدينية: هي التزام الإنسان بتعاليم الدين وحرصه على عمل الخير
+                        لاكتساب الثواب والبعد عن العقاب واطلاعه المستمر على أصل الكون والوجود.</div>
+                </div>
+
+                <div class="quiz-question">
+                    <div class="q-text"><span class="q-num">3</span> القيم الاجتماعية هي ركيزة الأمم الأساسية التي تبني
+                        عليها المجتمعات وتقام عليها الأمم</div>
+                    <div class="tf-options">
+                        <button class="tf-btn" onclick="selectTF(this,'صح',19)">✓ صح</button>
+                        <button class="tf-btn" onclick="selectTF(this,'خطأ',19)">✗ خطأ</button>
+                    </div>
+                    <div class="explanation">صح — القيم الاجتماعية تعد ركيزة أساسية في المجتمعات وتقام عليها الأمم
+                        وتتعلق بالأخلاق والمبادئ وحصر معايير عامة ضابطة للسلوك البشري القويم.</div>
+                </div>
+
+                <div class="quiz-question">
+                    <div class="q-text"><span class="q-num">4</span> الدوافع هي أحد المحددات الأساسية للسلوك ويمكن
+                        المقارنة بين الدافع والقيم على أساس نوع الهدف في كل منهما</div>
+                    <div class="tf-options">
+                        <button class="tf-btn" onclick="selectTF(this,'خطأ',20)">✓ صح</button>
+                        <button class="tf-btn" onclick="selectTF(this,'خطأ',20)">✗ خطأ</button>
+                    </div>
+                    <div class="explanation">خطأ — القيم (وليس الدوافع) هي أحد المحددات الأساسية للسلوك. ويمكن المقارنة
+                        بين الدافع والقيم على أساس نوع الهدف في كل منهما.</div>
+                </div>
+
+                <div class="quiz-question">
+                    <div class="q-text"><span class="q-num">5</span> نسق القيمي هو مجموعة من القيم مرتبة حسب أهميتها
+                        تنظم سلوك الفرد وتصرفاته</div>
+                    <div class="tf-options">
+                        <button class="tf-btn" onclick="selectTF(this,'صح',21)">✓ صح</button>
+                        <button class="tf-btn" onclick="selectTF(this,'خطأ',21)">✗ خطأ</button>
+                    </div>
+                    <div class="explanation">صح — النسق القيمي: مجموعة من القيم المترابطة التي تنظم سلوك الفرد وتصرفاته
+                        وتتم غالباً دون وعي الفرد، مرتبة حسب أهميتها.</div>
+                </div>
+
+                <div class="quiz-question">
+                    <div class="q-text"><span class="q-num">6</span> ظروف ووقائع المجتمع الأمريكي هو الذي أدى إلى ظهور
+                        مهنة الخدمة الاجتماعية كمهنة مجتمع</div>
+                    <div class="tf-options">
+                        <button class="tf-btn" onclick="selectTF(this,'صح',22)">✓ صح</button>
+                        <button class="tf-btn" onclick="selectTF(this,'خطأ',22)">✗ خطأ</button>
+                    </div>
+                    <div class="explanation">صح — ظروف ووقائع المجتمع الأمريكي هو الذي أدى إلى ظهور مهنة الخدمة
+                        الاجتماعية كمهنة مجتمع، استجابة أصيلة لظروف وواقع هذا المجتمع.</div>
+                </div>
+
+                <div class="quiz-question">
+                    <div class="q-text"><span class="q-num">7</span> القيمة هي مجموعة من المعايير مركبة تستخدم كمستوى
+                        للسلوك وتستهدف الأدوار الاجتماعية</div>
+                    <div class="tf-options">
+                        <button class="tf-btn" onclick="selectTF(this,'خطأ',23)">✓ صح</button>
+                        <button class="tf-btn" onclick="selectTF(this,'خطأ',23)">✗ خطأ</button>
+                    </div>
+                    <div class="explanation">خطأ — هذا تعريف الأساس القيمي للخدمة الاجتماعية وليس القيمة. القيمة هي
+                        مجموعة الصفات الأخلاقية الفاصلة التي تعتمد على التعاليم الدينية في توجيه السلوك البشري.</div>
+                </div>
+
+                <div class="quiz-question">
+                    <div class="q-text"><span class="q-num">8</span> السلوك المهني للأخصائي الاجتماعي هو الأفعال الصادرة
+                        من الأخصائي الاجتماعي بأنه الأفعال الصادرة من الأخصائي الاجتماعي والموجهة</div>
+                    <div class="tf-options">
+                        <button class="tf-btn" onclick="selectTF(this,'صح',24)">✓ صح</button>
+                        <button class="tf-btn" onclick="selectTF(this,'خطأ',24)">✗ خطأ</button>
+                    </div>
+                    <div class="explanation">صح — السلوك المهني للأخصائي الاجتماعي هو الأفعال الصادرة منه والموجهة نحو
+                        نسق العمل للمجتمع وتحتوي على إحداث تغييرات مقصودة أو إدخال تعديلات عليه.</div>
+                </div>
+
+            </div>
+            <button class="btn-check" onclick="checkTF('tfquiz','tf-score')">✔ تحقق من الإجابات</button>
+
+            <!-- Multiple choice comprehensive -->
+            <h3 style="color:var(--gold-light);margin:35px 0 15px;font-size:17px;">📝 أسئلة اختيار من متعدد — شاملة</h3>
+            <div id="comp-score" class="quiz-score"></div>
+            <div class="quiz-container" id="compquiz">
+
+                <div class="quiz-question" data-correct="أ">
+                    <div class="q-text"><span class="q-num">1</span> الميثاق الأخلاقي للأخصائيين الاجتماعيين هو:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'أ',25)"><span
+                                class="option-letter">أ</span>رابطة مهنية ترسمية للأخصائيين الاجتماعيين والتي تحدد
+                            معايير معينة من السلوك المهني والممارسة</div>
+                        <div class="option" onclick="selectOption(this,'أ',25)"><span
+                                class="option-letter">ب</span>وثيقة تاريخية لا تتعلق بالممارسة المهنية</div>
+                        <div class="option" onclick="selectOption(this,'أ',25)"><span class="option-letter">ج</span>دليل
+                            للعملاء فقط</div>
+                        <div class="option" onclick="selectOption(this,'أ',25)"><span class="option-letter">د</span>نظام
+                            عقوبات للأخصائيين المخطئين</div>
+                    </div>
+                    <div class="explanation">الميثاق الأخلاقي هو رابطة مهنية ترسمية للأخصائيين الاجتماعيين والتي تحدد
+                        معايير معينة من السلوك المهني، ويكون دليلاً للسلوك المهني للسلوك الأخلاقي للسلوك المهني لجميع
+                        الأخصائيين الاجتماعيين.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="ج">
+                    <div class="q-text"><span class="q-num">2</span> يقسم موريس Morris محددات النسق القيمي إلى ثلاث فئات
+                        أساسية هي:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ج',26)"><span class="option-letter">أ</span>فئة
+                            أخلاقية — فئة اجتماعية — فئة ثقافية</div>
+                        <div class="option" onclick="selectOption(this,'ج',26)"><span class="option-letter">ب</span>فئة
+                            دينية — فئة سياسية — فئة اقتصادية</div>
+                        <div class="option" onclick="selectOption(this,'ج',26)"><span class="option-letter">ج</span>فئة
+                            المحددات البيئية والاجتماعية — فئة المحددات السيكولوجية — فئة المحددات البيولوجية</div>
+                        <div class="option" onclick="selectOption(this,'ج',26)"><span class="option-letter">د</span>فئة
+                            ذاتية — فئة موضوعية — فئة معيارية</div>
+                    </div>
+                    <div class="explanation">يقسم موريس Morris هذه المحددات إلى ثلاث فئات أساسية: الفئة الأولى: المحددات
+                        البيئية والاجتماعية — الفئة الثانية: المحددات السيكولوجية — الفئة الثالثة: المحددات البيولوجية.
+                    </div>
+                </div>
+
+                <div class="quiz-question" data-correct="ب">
+                    <div class="q-text"><span class="q-num">3</span> من أهم قيم الخدمة الاجتماعية لتحقيق السياسة
+                        الاجتماعية:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ب',27)"><span
+                                class="option-letter">أ</span>التأكيد على التنافس الاقتصادي بين الأفراد</div>
+                        <div class="option" onclick="selectOption(this,'ب',27)"><span
+                                class="option-letter">ب</span>الالتزام بأن جميع أفراد المجتمع لهم الحق في أن يقرروا ما
+                            يريدونه (حق تقرير المصير)</div>
+                        <div class="option" onclick="selectOption(this,'ب',27)"><span
+                                class="option-letter">ج</span>تحقيق الربح المادي للمؤسسات الاجتماعية</div>
+                        <div class="option" onclick="selectOption(this,'ب',27)"><span
+                                class="option-letter">د</span>إعطاء الأولوية للدولة على الفرد</div>
+                    </div>
+                    <div class="explanation">من أهم قيم الخدمة الاجتماعية: الالتزام بأن جميع أفراد المجتمع لهم الحق في
+                        أن يقرروا ما يريدونه بأنفسهم (حق تقرير المصير) وهذا من القيم الجوهرية للمهنة.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="د">
+                    <div class="q-text"><span class="q-num">4</span> عدد معايير أخلاقيات ممارسة الخدمة الاجتماعية
+                        الإلكترونية هو:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'د',28)"><span class="option-letter">أ</span>8
+                            معايير</div>
+                        <div class="option" onclick="selectOption(this,'د',28)"><span class="option-letter">ب</span>10
+                            معايير</div>
+                        <div class="option" onclick="selectOption(this,'د',28)"><span class="option-letter">ج</span>12
+                            معياراً</div>
+                        <div class="option" onclick="selectOption(this,'د',28)"><span class="option-letter">د</span>14
+                            معياراً</div>
+                    </div>
+                    <div class="explanation">أخلاقيات ممارسة الخدمة الاجتماعية الإلكترونية تشمل 14 معياراً تغطي جميع
+                        جوانب الممارسة الإلكترونية من الأخلاق والوصول حتى التعليم المستمر والعلاقات مع الزملاء.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="ب">
+                    <div class="q-text"><span class="q-num">5</span> الميثاق الإسلامي للخدمة الاجتماعية يلتزم بـ:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ب',29)"><span class="option-letter">أ</span>فصل
+                            الدين عن الممارسة المهنية تماماً</div>
+                        <div class="option" onclick="selectOption(this,'ب',29)"><span
+                                class="option-letter">ب</span>الالتزام بالعقيدة الإسلامية قولاً وعملاً، والالتزام
+                            بالأمانة الإسلامية في الأداء</div>
+                        <div class="option" onclick="selectOption(this,'ب',29)"><span
+                                class="option-letter">ج</span>تطبيق الأنظمة الغربية فقط في الممارسة</div>
+                        <div class="option" onclick="selectOption(this,'ب',29)"><span
+                                class="option-letter">د</span>الابتعاد عن أي التزام ديني أثناء العمل</div>
+                    </div>
+                    <div class="explanation">الميثاق الإسلامي: الالتزام الممارس بالعقيدة الإسلامية قولاً وعملاً،
+                        والالتزام بالأمانة الإسلامية في الأداء، والتدخل عند المعصية بالأسلوب المناسب، وعدم التعارض مع
+                        تعاليم الدين.</div>
+                </div>
+
+                <div class="quiz-question" data-correct="ج">
+                    <div class="q-text"><span class="q-num">6</span> المسئولية الاجتماعية العامة تعني:</div>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this,'ج',30)"><span
+                                class="option-letter">أ</span>إقرار الفرد فقط بحقوقه دون واجباته</div>
+                        <div class="option" onclick="selectOption(this,'ج',30)"><span
+                                class="option-letter">ب</span>الالتزام الكامل للفرد تجاه الدولة فقط</div>
+                        <div class="option" onclick="selectOption(this,'ج',30)"><span
+                                class="option-letter">ج</span>إقرار الفرد بما يصدر عنه من أفعال واستعداده لتحمل نتائج
+                            الأفعال والقدرة على الالتزام بالتزاماته الاجتماعية</div>
+                        <div class="option" onclick="selectOption(this,'ج',30)"><span class="option-letter">د</span>قدرة
+                            المجتمع على مراقبة أفراده فقط</div>
+                    </div>
+                    <div class="explanation">المسئولية الاجتماعية العامة: إقرار الفرد بما يصدر عنه من أفعال واستعداده
+                        لتحمل نتائج الأفعال؛ فهي القدرة على الالتزام بالتزاماته الاجتماعية بجهوده وإرادته الخاصة.</div>
+                </div>
+
+            </div>
+            <button class="btn-check" onclick="checkQuiz('compquiz','comp-score')">✔ تحقق من الإجابات</button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>مادة أخلاقيات الممارسة المهنية للخدمة الاجتماعية (٤) &nbsp;|&nbsp; الدكتور / طارق &nbsp;|&nbsp; محاضرة ليلة
+            الامتحان</p>
+        <p style="margin-top:6px;font-size:11px;">جميع المحتويات مستخرجة من مذكرة الدكتور طارق الأصلية</p>
+    </footer>
+
+    <script>
+        function showSection(id) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.nav-tab active').forEach(t => t.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+            event.target.classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleAcc(header) {
+            const item = header.parentElement;
+            item.classList.toggle('open');
+        }
+
+        // Quiz logic
+        const answers = {};
+        const tfAnswers = {};
+
+        function selectOption(el, correct, qId) {
+            const qEl = el.closest('.quiz-question');
+            const options = qEl.querySelectorAll('.option');
+            options.forEach(o => { o.classList.remove('correct', 'wrong'); o.style.pointerEvents = 'none'; });
+            if (el.textContent.includes(correct) || checkCorrectOption(el, qEl.dataset.correct)) {
+                el.classList.add('correct');
+            } else {
+                el.classList.add('wrong');
+                options.forEach(o => {
+                    if (checkCorrectOption(o, qEl.dataset.correct)) o.classList.add('correct');
+                });
+            }
+            answers[qId] = checkCorrectOption(el, qEl.dataset.correct);
+            const exp = qEl.querySelector('.explanation');
+            if (exp) exp.classList.add('show');
+        }
+
+        function checkCorrectOption(el, correct) {
+            const letter = el.querySelector('.option-letter').textContent.trim();
+            return letter === correct;
+        }
+
+        function selectTF(btn, val, qId) {
+            const qEl = btn.closest('.quiz-question');
+            const btns = qEl.querySelectorAll('.tf-btn');
+            btns.forEach(b => b.classList.remove('selected'));
+            btn.classList.add('selected');
+            tfAnswers[qId] = val;
+        }
+
+        function checkQuiz(containerId, scoreId) {
+            const container = document.getElementById(containerId);
+            const questions = container.querySelectorAll('.quiz-question');
+            let correct = 0;
+            questions.forEach(q => {
+                const opts = q.querySelectorAll('.option');
+                opts.forEach(o => {
+                    if (o.classList.contains('correct')) correct++;
+                });
+            });
+            const scoreEl = document.getElementById(scoreId);
+            const total = questions.length;
+            scoreEl.textContent = `نتيجتك: ${correct} / ${total} — ${Math.round(correct / total * 100)}%`;
+            scoreEl.classList.add('show');
+            scoreEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function checkTF(containerId, scoreId) {
+            const container = document.getElementById(containerId);
+            const questions = container.querySelectorAll('.quiz-question');
+            const correctAnswers = ['صح', 'صح', 'صح', 'خطأ', 'صح', 'صح', 'خطأ', 'صح'];
+            let correct = 0;
+            questions.forEach((q, i) => {
+                const btns = q.querySelectorAll('.tf-btn');
+                const exp = q.querySelector('.explanation');
+                if (exp) exp.classList.add('show');
+                btns.forEach(btn => {
+                    btn.style.pointerEvents = 'none';
+                    if (btn.textContent.includes(correctAnswers[i])) {
+                        btn.classList.add('correct');
+                        if (btn.classList.contains('selected')) correct++;
+                    } else if (btn.classList.contains('selected')) {
+                        btn.classList.add('wrong');
+                    }
+                });
+            });
+            const scoreEl = document.getElementById(scoreId);
+            const total = questions.length;
+            scoreEl.textContent = `نتيجتك: ${correct} / ${total} — ${Math.round(correct / total * 100)}%`;
+            scoreEl.classList.add('show');
+            scoreEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    </script>
+</body>
+
+</html>
